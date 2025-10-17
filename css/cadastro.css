@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #f5ebe1;
+    color: #472808;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    background-color: #472808;
+    padding: 30px;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: #f5ebe1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #d9732a;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Formulário */
+.cadastro {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.cadastro h1 {
+    font-size: 32px;
+    color: #d9732a;
+    margin-bottom: 10px;
+}
+
+.cadastro p {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #fffaf4;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.campo-form {
+    margin-bottom: 20px;
+}
+
+.campo-form input,
+.campo-form select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #472808;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.campo-form input:focus,
+.campo-form select:focus {
+    border-color: #d9732a;
+    outline: none;
+    box-shadow: 0 0 5px rgba(217, 115, 42, 0.4);
+}
+
+.campo-form button {
+    background-color: #d9732a;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+.campo-form button:hover {
+    background-color: #472808;
+}
+
+/* Rodapé */
+footer {
+    background-color: #472808;
+    color: #ff5e1b;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}

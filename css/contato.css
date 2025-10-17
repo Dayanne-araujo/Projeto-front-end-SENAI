@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%; /* Garante que a altura total da página ocupe toda a tela */
+    margin: 0; /* Remove qualquer margem padrão do body */
+    display: flex;  /* Torna o body flexível */
+    flex-direction: column;  /* Organiza o conteúdo em uma coluna */
+}
+
+
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: #f5ebe1;
+    color:#472808;
+}
+
+main {
+    flex: 1; /* Isso garante que o main ocupe o espaço restante */
+}
+
+
+nav ul {
+    display: flex;
+    list-style: none;
+    background-color: #472808;
+    padding: 30px;
+    justify-content: center;
+    gap: 30px;
+  
+}
+
+nav ul li{
+    margin: 0 15px;
+}
+
+nav ul li a{
+ color:#f5ebe1;   
+ text-decoration: none;
+ font-weight: bold;
+}
+
+nav ul li a:hover{
+    
+    background-color: #d9732a;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Parte contatos */
+.contato{
+    background-color: #f5ebe1;
+    padding: 40px 20px;
+    color: #472808;
+    text-align: center;
+}
+
+
+.contato h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #d9732a;
+}
+.informacoes-contato{
+background-color:#fffaf4;
+padding: 20px;
+border-radius: 10px;
+}
+
+.informacoes-contato h2{
+font-size: 24px;
+color:#472808;
+}
+
+.informacoes-contato p{
+    font-size: 16px;
+    margin: 5px 0;
+    font-family: 'Poppins', sans-serif;  /* Fonte personalizada no endereço */
+}
+
+/* Efeito de hover no título (Endereço, Telefone, etc.) */
+.informacoes-contato h2:hover {
+    color: #d9732a; /* Altera a cor do título ao passar o mouse */
+    transform: scale(1.05); /* Dá um efeito de aumento no título */
+}
+
+/* Efeito de hover no texto (Endereço, Telefone, etc.) */
+.informacoes-contato p:hover, .informacoes-contato ul li:hover {
+    color: #d9732a; /* Altera a cor do texto ao passar o mouse */
+    transform: scale(1.03); /* Dá um efeito de aumento suave no texto */
+}
+
+.informacoes-contato ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.informacoes-contato ul li{
+    font-size: 16px;
+    color: #6c4c36;
+    margin-bottom: 10px;
+}
+
+footer{
+background-color: #472808;
+color: #ff5e1b;
+text-align: center;
+padding: 20px;
+bottom: 0;
+left: 0;
+width: 100%;
+}

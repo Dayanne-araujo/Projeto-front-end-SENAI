@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  background-color: #3b2415; /* Marrom escuro chique */
+  color: #f5ebe1;
+  line-height: 1.6;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  background-color: #2a180e;
+  padding: 30px;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  color: #f5ebe1;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  background-color: #d9732a;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  gap: 40px;
+  min-height: 100vh;
+}
+
+.imagem-pessoal img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.imagem-pessoal img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.1);
+}
+
+.texto-pessoal {
+  max-width: 600px;
+}
+
+.texto-pessoal h1 {
+  font-size: 32px;
+  color: #ffb37b; /* Laranja suave */
+  margin-bottom: 20px;
+}
+
+.texto-pessoal p {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.redes-sociais {
+  margin-top: 30px;
+}
+
+.redes-sociais h2 {
+  font-size: 20px;
+  color: #ffb37b; /* mesmo tom usado no título principal */
+  margin-bottom: 10px;
+}
+
+.redes-sociais p {
+  font-size: 16px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.redes-sociais i {
+  margin-right: 8px;
+  color: #ffb37b; /* combina com o tema do site */
+  font-size: 18px;
+}
+
+
+/* Rodapé */
+footer {
+  background-color: #2a180e;
+  color: #ffb37b;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+}
